@@ -1,182 +1,40 @@
-<h1 align="center" style="color:DodgerBlue;">
-  Hey, I'm Adalberto Santos! 👋<br>
-  <small>Staff Backend Engineer • Engineering Leader • Distributed Systems Specialist</small>
-</h1>
+### Hi, I'm Adalberto 👋
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/adalbertosantos/">
-    <img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white">
-  </a>
-  <a href="https://github.com/AdeOSantos">
-    <img src="https://img.shields.io/github/followers/AdeOSantos?label=follow&style=social">
-  </a>
-</p>
+Backend engineer from Americana, São Paulo 🇧🇷. For 17 years I've been doing the thing I still enjoy most: making systems faster and calmer under pressure.
 
-------------------------------------------------------------------------
-[![Adalberto Santos profile views](https://u8views.com/api/v1/github/profiles/35299134/views/day-week-month-total-count.svg)](https://u8views.com/github/adeosantos)
-## 🚀 About Me
+Right now I'm a **Staff Engineer at Expeditors** 🚢, working on the platforms that move freight around the world, and lately on getting LLMs to make sense of messy supply-chain data.
 
-I'm a **Staff Backend Engineer & Senior Engineering Leader** with **17+
-years** building **high-performance, mission-critical distributed
-systems** in **Golang** and **Java**.
-My work spans fintech, industrial IoT, fraud prevention, and global SaaS
-platforms - always with a focus on:
+---
 
--   ⚡ **Low-latency microservices** (sub-50ms p99)
--   🧵 **Concurrency, multithreading & event-driven architectures**
--   ☁️ **Massive-scale cloud-native platforms (AWS, Kubernetes,
-    Terraform, GitOps)**
--   🌎 **Leading and mentoring LATAM engineering teams (10--15
-    engineers)**
--   📈 **Modernization, cost optimization, and reliability improvements
-    at scale**
+#### ⚡ How I got hooked
 
-I build systems that **move millions of events per day**, **scale to
-millions of RPS**, and stay **observable, predictable, and blazing
-fast** - even under extreme load.
-And I deeply enjoy defining standards, building engineering culture, and
-mentoring future tech leaders.
+My first serious jobs were on trading systems at places like BNP Paribas and Itaú Asset, where a slow millisecond was something people noticed. That's where I learned to love profilers, GC logs and the moment a flame graph finally tells you the truth. I still get a small thrill from that.
 
-------------------------------------------------------------------------
+#### 🛠️ Work I'm proud of (built with great teams)
 
-## 🧠 Currently Working On
+- 🐹 Brought **Go** into the hot paths of an industrial IoT platform at Buckman: **~45% lower latency, 35% less compute**
+- 🏦 Took financial APIs at RGP from **400ms p99 to under 60ms**
+- 🧩 Broke a big Java monolith into **40+ services** without stopping the business that ran on it
 
--   🌐 Leading architecture & engineering for a global **industrial IoT
-    platform** handling 10M+ events/day
--   🔥 Modernizing legacy architectures into **cloud-native
-    microservices** (Java, Golang, WebFlux)
--   🧭 Strengthening my executive tech leadership path (Principal →
-    Director → CTO)
--   📘 Mastering large-scale distributed systems, observability, and
-    high-performance design
--   🧑‍🏫 Mentoring engineers in **architecture, leadership, and
-    high-performance backend engineering**
+#### 🤝 People first
 
-------------------------------------------------------------------------
+I've led teams of **10 to 15 engineers** across Latin America. My favorite days are the ones where someone I've worked with ships a design better than the one I had in mind. Good engineering is a team sport, and the best code reviews I've had taught me something.
 
-## 🏆 Engineering Impact (Highlights)
+#### 🤖 What I'm curious about now
 
--   🚀 Cut **p99 latency to under 50ms** on high-throughput services by tuning concurrency and hot paths
--   💰 Reduced **25-40%** on rewritten platforms through right-sizing and architecture changes
--   🧩 Lowered **MTTR ~35%** by improving observability and incident response
--   🏗️ Modernized monoliths into **40+ microservices** using Java +
-    Spring Boot + WebFlux
--   ⚡ Introduced Golang to critical workloads → **45% latency
-    improvement** & major compute savings
--   📦 Standardized **Kubernetes, Kafka, Redis, OpenTelemetry, GitOps**
-    across squads and regions
+AI systems, the kind you can actually trust in production:
 
+- 🔗 **At work:** agentic workflows and vector search over supply-chain data
+- 📚 **On the side:** a RAG project over the GDPR that only answers when it can cite the source, plus an eval set built to catch it when it doesn't
 
-    
+LLMs remind me of trading systems: easy to demo, hard to trust. The fun part is measuring, tightening and proving them. And I think *"I don't know"* is an underrated feature. 🙂
 
-------------------------------------------------------------------------
+---
 
-## 🛠️ Tech Toolbox
+#### 🧰 Day-to-day toolbox
 
-``` yaml
-AdalbertoSantos:
-  Languages:
-    - Golang (expert)
-    - Java 8 - 25 (expert)
-    - TypeScript
-    - Python
-  Core Skills:
-    - Distributed Systems
-    - High-Performance Microservices
-    - Concurrency & Multithreading
-    - Low-Latency Architecture
-    - Event-Driven Systems (Kafka, Kinesis)
-  Architecture:
-    - DDD
-    - Clean Architecture
-    - Hexagonal
-    - CQRS
-    - gRPC
-    - HA + Fault Tolerance
-  Cloud & Platform:
-    - AWS (expert), Azure, GCP
-    - Kubernetes (EKS/AKS/GKE)
-    - Terraform, Helm, ArgoCD, GitOps
-  Data & Storage:
-    - PostgreSQL, DynamoDB, Redis, MongoDB
-  Observability:
-    - OpenTelemetry, Prometheus, Grafana, Jaeger, Datadog
-  DevOps:
-    - GitHub Actions, GitLab CI, Jenkins, Docker
-```
+`Go` `Java` `Python` `Kafka` `Kubernetes` `PostgreSQL` `Redis` `OpenTelemetry` `AWS` `Azure` `LangGraph` `pgvector`
 
-------------------------------------------------------------------------
+#### 💬 Let's talk
 
-## 💼 Recent Experience
-
-### **Buckman - Technical Lead LATAM (2025 - Present)**
-
--   Leading 11 engineers across LATAM on a **global industrial IoT
-    platform** (10M+ events/day)
--   Introduced Golang → **45% latency improvement**, **35% lower compute
-    costs**
--   Modernized a monolithic Java system into **40+ cloud-native
-    microservices**
--   Led GitOps adoption → **60% faster deployments**
-
-### **idwall - TAM + Hands-on Staff Engineer (2023 - 2025)**
-
--   Improved platform throughput by **40%** with Kafka + Go
-    optimizations
--   Reduced API p95 latency by **30%** using concurrency and JVM tuning
--   Delivered new onboarding architecture with Clean Architecture + gRPC
-
-### **Andela - Staff Software Engineer (2022 - 2023)**
-
--   Defined Go/Java architectural standards across **6 global squads**
--   Boosted reliability by **30%** using resilience patterns & chaos
-    testing
-
-### **RGP - Engineering Manager (2018 - 2022)**
-
--   Built low-latency financial APIs → **p99 from 400ms → \<60ms**
--   Increased engineering velocity by **35%**
-
-### **Earlier Roles (2009 - 2017)**
-
-High-performance financial systems (FIX protocol, trading, HFT, Java low
-latency)
-
-------------------------------------------------------------------------
-
-## 🎓 Education & Certifications
-
--   MBA, FGV (2019)
--   B.Sc. Control & Automation Engineering, UNICAMP (2009)
--   B.Sc. Computer Science (in progress), Anhembi Morumbi (2026)
--   Cambridge C1 (Advanced English)
--   AWS Cloud Practitioner (in progress)
-
-------------------------------------------------------------------------
-
-## 🌍 Languages
-
-🇧🇷 Portuguese (native)
-🇺🇸 English (C1 -- fluent)
-🇪🇸 Spanish (fluent)
-
-------------------------------------------------------------------------
-
-## ⚡ Fun Facts
-
--   I love **scaling systems**, **mentoring engineers**, and **turning
-    chaos into architecture**
--   My favorite playgrounds: **microservices, concurrency, distributed
-    tracing, high throughput**
--   I believe great engineering is a mix of:
-    **clarity, simplicity, ownership, and leadership**
-
-------------------------------------------------------------------------
-
-## 📫 Connect with Me
-
-If you love **architecture, performance engineering, distributed
-systems, or tech leadership**, let's talk!
-
-👉 **LinkedIn:** linkedin.com/in/adalbertosantos
-👉 **GitHub:** github.com/AdeOSantos
+Most of my code lives in company repos, so this profile is quieter than my day job. If you're into performance, Go, distributed systems, making LLMs behave in production, or growing strong teams, say hi on [LinkedIn](https://www.linkedin.com/in/adalbertosantos/).
